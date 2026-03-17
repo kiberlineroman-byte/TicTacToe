@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic-Tac-Toe Glow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="screen" id="menu">
+    <h1 class="title">TIC TAC TOE</h1>
+    <button class="btn primary" id="play">PLAY</button>
+  </div>
+
+  <div class="screen hidden" id="choose">
+    <h2 class="subtitle">Choose your symbol</h2>
+    <div class="choose-container">
+      <button class="symbol-btn x" id="chooseX">X</button>
+      <button class="symbol-btn o" id="chooseO">O</button>
+    </div>
+    <button class="btn back" id="back">← Back</button>
+  </div>
+
+  <div class="screen hidden" id="game">
+    <div class="header">
+      <h2 id="status">Your turn</h2>
+      <div id="scores">You: 0 – Bot: 0</div>
+    </div>
+
+    <div class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <button class="btn restart" id="restart">PLAY AGAIN</button>
+    <button class="btn menu" id="toMenu">MAIN MENU</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
